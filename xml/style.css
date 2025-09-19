@@ -1,0 +1,29 @@
+Uhart {
+  display: block;
+  margin: 1rem;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+student {
+  display: block;
+  margin: 1rem 0;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fafafa;
+}
+
+student::before {
+  content:
+    "ID: " attr(studid) "  •  Year: " attr(Yr) "\A"
+    "Status: " attr(status) "  •  Preferred: " attr(prefname) "\A"
+    "Email: " attr(email) "  •  Phone: " attr(phone) "\A"
+    "GPA: " attr(gpa) "\A"
+    "Major: " attr(major) "  •  Minor: " attr(minor) "\A"
+    "Advisor: " attr(advisor) "\A"
+    "Enrolled: " attr(initialenrollmentdate) "  •  Grad: " attr(graddate);
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  white-space: pre-wrap; /* makes the \A line breaks render */
+}
